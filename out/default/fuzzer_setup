@@ -1,0 +1,6 @@
+# environment variables:
+AFL_CUSTOM_INFO_PROGRAM=/home/jeremy/fuzzing_xpdf/install/bin/pdftotext
+AFL_CUSTOM_INFO_PROGRAM_ARGV=@@ /home/jeremy/fuzzing_xpdf/output
+AFL_CUSTOM_INFO_OUT=/home/jeremy/fuzzing_xpdf/out//default
+# command line:
+'afl-fuzz' '-i' '/home/jeremy/fuzzing_xpdf/pdf_examples/' '-o' '/home/jeremy/fuzzing_xpdf/out/' '-s' '123' '--' '/home/jeremy/fuzzing_xpdf/install/bin/pdftotext' '@@' '/home/jeremy/fuzzing_xpdf/output'

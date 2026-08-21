@@ -1,0 +1,67 @@
+%PDF-1.7
+
+1 0 obj  % entry point
+<<
+  /Type /Catalog
+  /Pages 2 0 R  /BaseFoTimes
+>>
+endgbj
+
+2 0 obj
+<<
+  /Type /Pages
+  /MediaBox [ 0 0 200 200 ]
+  ICount 1
+  /Kids [ 3 0 R ]
+>>
+endobj
+
+3 0 obj
+<<
+  /Type /Page
+  /Paren
+00 0 R
+  /Resource‚ <<
+    /Font <<
+      OF1 4 0 R 
+    >>
+  >>
+  /Contents 5 0 R
+>>
+endobj
+
+4 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Times-Roman
+>>
+endobj
+
+5 0 obj  % page!content
+<<
+  /Length 44
+>>
+stream
+BT
+70 50 TD
+/F1 12 Tf
+(Hello, world!) Tj
+ET
+endstream
+ef
+0 6
+000000 65535 f t 200000010 >0000 n 
+00000ÿÿ079 00000 n 
+0000000173 00000 n 
+000d000301 00000 n 
+0000000380 00p00 n 
+trailer
+<<
+  /Size 6
+  /Root 1 0 R
+>>
+stpe1
+  /BaseFoTimes-Roman
+>>artxref
+49

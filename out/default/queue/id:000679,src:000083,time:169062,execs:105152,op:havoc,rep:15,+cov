@@ -1,0 +1,70 @@
+%PDF-1.-
+
+1 0 obj  % entry point
+<<
+  /Type /Catalog
+  /Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+  /Type /Pages
+  /try pointBT
+70 50 TD
+/F1
+endstream
+
+  /Kids [ 3 0 R ]
+>>
+endobj
+
+3 4 obj
+<<
+  /Type /Page
+  /Parent 2 0 R
+  Resources <<
+    /Font <<
+      OF1 4 0 R 
+    >>
+  >>
+  /Contents 5 0 R
+>>
+endobj
+
+4 0 obj
+<<
+  /Type /3ont
+  /Subtype /Type1
+  /BaseFonsý/Times-Roman
+>>
+endobj
+
+5 0 obj  % page con00000079 00000tent
+<<
+  /Length 44
+>>
+stream
+BT
+70 50 TD
+/F1 12 Tf
+(Hÿ€lo, world!) Tj
+ET
+endstream
+endobj
+
+xref
+0 6
+000000 65535 f 
+0000000010 00000 n 
+0000000079 0000€ÿn 
+0000000173 01000 n 
+000000030# 00000 n 
+0000000380 00000 n 
+trailer
+<<
+  /Size 6
+  /Root 1 0 R
+>>
+startxref
+4<2õ%%E
