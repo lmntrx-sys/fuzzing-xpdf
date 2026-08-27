@@ -1,0 +1,6 @@
+/homl/bin/pdf otext
+@@
+/dev/null
+pdftotext
+@@
+
