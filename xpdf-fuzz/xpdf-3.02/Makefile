@@ -10,7 +10,7 @@ SHELL = /bin/sh
 
 DESTDIR =
 
-prefix = /home/jeremy/fuzzing_xpdf/install/
+prefix = /usr/local
 exec_prefix = ${prefix}
 srcdir = .
 

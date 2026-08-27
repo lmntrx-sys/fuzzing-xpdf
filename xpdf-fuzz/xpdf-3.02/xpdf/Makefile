@@ -8,7 +8,7 @@
 
 SHELL = /bin/sh
 
-prefix = /home/jeremy/fuzzing_xpdf/install/
+prefix = /usr/local
 srcdir = .
 
 
@@ -19,7 +19,7 @@ FOFILIBDIR = ../fofi
 SPLASHSRCDIR = $(srcdir)/../splash
 SPLASHLIBDIR = ../splash
 
-CXXFLAGS = -g -O2 -DHAVE_CONFIG_H -I.. -I$(GOOSRCDIR) -I$(FOFISRCDIR) -I$(SPLASHSRCDIR) -I$(srcdir)          
+CXXFLAGS = -g -O0 -DHAVE_CONFIG_H -I.. -I$(GOOSRCDIR) -I$(FOFISRCDIR) -I$(SPLASHSRCDIR) -I$(srcdir)          
 
 LDFLAGS = 
 
@@ -34,7 +34,7 @@ OTHERLIBS =   \
 	-L$(FOFILIBDIR) -lfofi \
 	-L$(GOOLIBDIR) -lGoo
 
-CXX = /home/jeremy/AFLplusplus/afl-clang-fast++
+CXX = g++
 
 LIBPREFIX = lib
 EXE = 

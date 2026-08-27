@@ -53,7 +53,7 @@
 /*
  * Full path for the system-wide xpdfrc file.
  */
-#define SYSTEM_XPDFRC "/home/jeremy/fuzzing_xpdf/install//etc/xpdfrc"
+#define SYSTEM_XPDFRC "/usr/local/etc/xpdfrc"
 
 /*
  * Various include files and functions.

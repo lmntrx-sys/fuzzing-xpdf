@@ -11,11 +11,11 @@ SHELL = /bin/sh
 srcdir = .
 
 
-CFLAGS = -g -O2 -DHAVE_CONFIG_H -I.. -I$(srcdir)
-CXXFLAGS = -g -O2 -DHAVE_CONFIG_H -I.. -I$(srcdir)
+CFLAGS = -g -O0 -DHAVE_CONFIG_H -I.. -I$(srcdir)
+CXXFLAGS = -g -O0 -DHAVE_CONFIG_H -I.. -I$(srcdir)
 
-CC = /home/jeremy/AFLplusplus/afl-clang-fast
-CXX = /home/jeremy/AFLplusplus/afl-clang-fast++
+CC = gcc
+CXX = g++
 AR = ar rc
 RANLIB = ranlib
 
